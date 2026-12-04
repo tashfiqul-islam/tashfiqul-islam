@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-labelledby="title desc">
+<title id="title">ghostframe: the cockpit for Claude Code</title>
+<desc id="desc">ghostframe: See what Claude is doing while it does it: a live timeline of every turn, and a status line. claude code plugin · windows · macos · linux. A sample turn: read width.ts ok, grep width ok, edit width.ts ok, run bun test fail, edit width.ts ok, run bun test pass, in 13s.</desc>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1f242c"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.16"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="720" height="860" fill="#0d1117"/>
+<rect width="720" height="860" fill="url(#dots)"/>
+<circle cx="360" cy="600" r="420" fill="url(#glow)"/>
+<path d="M32 40H68M224.4 40H554.1M652 40H688V820H32V40" fill="none" stroke="#30363d" stroke-dasharray="6 6"/><path d="M26 40h12M32 34v12" stroke="#6e7681" stroke-width="1.5"/><path d="M682 40h12M688 34v12" stroke="#6e7681" stroke-width="1.5"/><path d="M26 820h12M32 814v12" stroke="#6e7681" stroke-width="1.5"/><path d="M682 820h12M688 814v12" stroke="#6e7681" stroke-width="1.5"/><text x="76" y="45" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="1.5" fill="#9198a1">[ FEATURED ]</text><text x="644" y="45" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" letter-spacing="1.5" fill="#6e7681">[ MIT ]</text>
+<circle cx="80" cy="123" r="4" fill="#58a6ff"/><text x="94" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="2" fill="#58a6ff">THE COCKPIT FOR CLAUDE CODE</text>
+<text x="70" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.5" fill="#f0f6fc">ghostframe</text>
+<text x="76" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#9198a1">See what Claude is doing while it does it:</text>
+<text x="76" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#9198a1">a live timeline and a status line.</text>
+<path d="M76 330h568" stroke="#30363d"/>
+<text x="76" y="364" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="0.6" fill="#f0f6fc">CLAUDE CODE PLUGIN</text>
+<text x="76" y="398" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="0.6" fill="#6e7681">WINDOWS · MACOS · LINUX · V1.0.0</text>
+<path d="M76 432H112M303.5 432H644V788H76V432" fill="none" stroke="#30363d" stroke-dasharray="6 6"/><path d="M70 432h12M76 426v12" stroke="#6e7681" stroke-width="1.5"/><path d="M638 432h12M644 426v12" stroke="#6e7681" stroke-width="1.5"/><path d="M70 788h12M76 782v12" stroke="#6e7681" stroke-width="1.5"/><path d="M638 788h12M644 782v12" stroke="#6e7681" stroke-width="1.5"/><text x="120" y="437" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="1.5" fill="#9198a1">[ SAMPLE TURN ]</text>
+<text x="112" y="512" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1" fill="#f0f6fc">13s</text>
+<text x="194" y="508" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">worked · 6 steps</text>
+<text x="112" y="558" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">read width.ts</text>
+<rect x="282" y="548" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="282" y="548" width="18.9" height="12" rx="6" fill="#58a6ff"/>
+<text x="608" y="559" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#f0f6fc">ok</text>
+<text x="112" y="598" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">grep width</text>
+<rect x="282" y="588" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="300.9" y="588" width="13.5" height="12" rx="6" fill="#58a6ff"/>
+<text x="608" y="599" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#f0f6fc">ok</text>
+<text x="112" y="638" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">edit width.ts</text>
+<rect x="282" y="628" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="317.1" y="628" width="27" height="12" rx="6" fill="#58a6ff"/>
+<text x="608" y="639" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#f0f6fc">ok</text>
+<text x="112" y="678" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">run bun test</text>
+<rect x="282" y="668" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="346.8" y="668" width="54" height="12" rx="6" fill="#6e7681"/>
+<text x="608" y="679" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#6e7681">fail</text>
+<text x="112" y="718" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">edit width.ts</text>
+<rect x="282" y="708" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="403.5" y="708" width="27" height="12" rx="6" fill="#58a6ff"/>
+<text x="608" y="719" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#f0f6fc">ok</text>
+<text x="112" y="758" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#9198a1">run bun test</text>
+<rect x="282" y="748" width="270" height="12" rx="6" fill="#21262d"/>
+<rect x="433.2" y="748" width="81" height="12" rx="6" fill="#58a6ff"/>
+<text x="608" y="759" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" text-anchor="end" fill="#f0f6fc">pass</text>
+</svg>

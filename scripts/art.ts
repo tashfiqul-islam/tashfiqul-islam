@@ -62,6 +62,22 @@ export const PROFILE = {
       ["governance", 0.44],
     ],
   },
+  ghostframe: {
+    pitch: ["See what Claude is doing while it does it:", "a live timeline of every turn, and a status line."],
+    pitchNarrow: ["See what Claude is doing while it does it:", "a live timeline and a status line."],
+    traits: "CLAUDE CODE PLUGIN · WINDOWS · MACOS · LINUX",
+    traitsNarrow: ["CLAUDE CODE PLUGIN", "WINDOWS · MACOS · LINUX · V1.0.0"],
+    stack: "TYPESCRIPT · BUN · V1.0.0",
+    steps: [
+      ["read width.ts", 0, 0.07, "ok"],
+      ["grep width", 0.07, 0.05, "ok"],
+      ["edit width.ts", 0.13, 0.1, "ok"],
+      ["run bun test", 0.24, 0.2, "fail"],
+      ["edit width.ts", 0.45, 0.1, "ok"],
+      ["run bun test", 0.56, 0.3, "pass"],
+    ],
+    worked: "13s",
+  },
   life: {
     reading: ["The Infinite Game", "Simon Sinek"],
     readingNote: ["Finite players play to win;", "infinite players play to keep playing."],
@@ -494,6 +510,70 @@ export function charterSvg(mode: Mode, width: Width): string {
   ]);
 }
 
+/** The ghostframe sample turn: each step on a time track, a failed step in the quiet colour. */
+function timelineRows(ink: Style, x: number, y: number, width: number): string[] {
+  const trackX = x + 170;
+  const trackWidth = width - 170 - 56;
+  return PROFILE.ghostframe.steps.flatMap(([name, start, length, result], i) => {
+    const top = y + i * 40;
+    const failed = result === "fail";
+    return [
+      text({ fill: ink.muted, size: ink.label, text: name, x, y: top + 10 }),
+      `<rect x="${trackX}" y="${top}" width="${trackWidth}" height="12" rx="6" fill="${ink.track}"/>`,
+      `<rect x="${round(trackX + trackWidth * start)}" y="${top}" width="${round(trackWidth * length)}" height="12" rx="6" fill="${failed ? ink.faint : ink.accent}"/>`,
+      text({ anchor: "end", fill: failed ? ink.faint : ink.ink, size: ink.label, text: result, x: x + width, y: top + 11 }),
+    ];
+  });
+}
+
+/**
+ * Renders the ghostframe spotlight: pitch on the left, a sample turn's timeline on the right.
+ *
+ * @param mode - GitHub colour mode the image is for.
+ * @param width - Desktop (`wide`, 1280 × 520) or phone (`narrow`, 720 × 860) layout.
+ * @returns A standalone SVG document.
+ */
+export function ghostframeSvg(mode: Mode, width: Width): string {
+  const ink = style(mode, width);
+  const { ghostframe } = PROFILE;
+  const label = {
+    desc: `ghostframe: ${ghostframe.pitch.join(" ")} ${ghostframe.traits.toLowerCase()}. A sample turn: ${ghostframe.steps.map(([name, , , result]) => `${name} ${result}`).join(", ")}, in ${ghostframe.worked}.`,
+    title: "ghostframe: the cockpit for Claude Code",
+  };
+  const worked = (x: number, y: number): string[] => [
+    text({ fill: ink.ink, font: "sans", size: 44, text: ghostframe.worked, tracking: -1, weight: 800, x, y }),
+    text({ fill: ink.muted, size: ink.label, text: `worked · ${ghostframe.steps.length} steps`, x: x + 82, y: y - 4 }),
+  ];
+  if (width === "wide") {
+    return sheet(ink, { height: 520, width: 1280 }, { cx: 960, cy: 260, r: 440 }, label, [
+      frame(ink, { height: 440, note: "OPEN SOURCE · MIT", title: "FEATURED", width: 1200, x: 40, y: 40 }),
+      eyebrow(ink, 92, 132, "THE COCKPIT FOR CLAUDE CODE"),
+      text({ fill: ink.ink, font: "sans", size: 84, text: "ghostframe", tracking: -3, weight: 800, x: 86, y: 228 }),
+      text({ fill: ink.muted, font: "sans", size: 20, text: ghostframe.pitch[0], x: 92, y: 280 }),
+      text({ fill: ink.muted, font: "sans", size: 20, text: ghostframe.pitch[1], x: 92, y: 308 }),
+      rule(ink, 92, 344, 540),
+      text({ fill: ink.ink, size: ink.small, text: ghostframe.traits, tracking: 1.2, x: 92, y: 380 }),
+      text({ fill: ink.faint, size: ink.small, text: ghostframe.stack, tracking: 1.2, x: 92, y: 408 }),
+      frame(ink, { height: 344, title: "SAMPLE TURN", width: 496, x: 696, y: 96 }),
+      ...worked(736, 178),
+      ...timelineRows(ink, 736, 214, 416),
+    ]);
+  }
+  return sheet(ink, { height: 860, width: 720 }, { cx: 360, cy: 600, r: 420 }, label, [
+    frame(ink, { height: 780, note: "MIT", title: "FEATURED", width: 656, x: 32, y: 40 }),
+    eyebrow(ink, 76, 128, "THE COCKPIT FOR CLAUDE CODE"),
+    text({ fill: ink.ink, font: "sans", size: 76, text: "ghostframe", tracking: -2.5, weight: 800, x: 70, y: 218 }),
+    text({ fill: ink.muted, font: "sans", size: ink.body, text: ghostframe.pitchNarrow[0], x: 76, y: 268 }),
+    text({ fill: ink.muted, font: "sans", size: ink.body, text: ghostframe.pitchNarrow[1], x: 76, y: 296 }),
+    rule(ink, 76, 330, 568),
+    text({ fill: ink.ink, size: ink.small, text: ghostframe.traitsNarrow[0], tracking: 0.6, x: 76, y: 364 }),
+    text({ fill: ink.faint, size: ink.small, text: ghostframe.traitsNarrow[1], tracking: 0.6, x: 76, y: 398 }),
+    frame(ink, { height: 356, title: "SAMPLE TURN", width: 568, x: 76, y: 432 }),
+    ...worked(112, 512),
+    ...timelineRows(ink, 112, 548, 496),
+  ]);
+}
+
 /** One life cell: mono label, sans title, muted note. */
 function lifeCell(ink: Style,
   x: number,
@@ -716,6 +796,7 @@ export function art(): Record<string, string> {
   const files: Record<string, string> = {};
   const pieces = {
     charter: charterSvg,
+    ghostframe: ghostframeSvg,
     hero: heroSvg,
     life: lifeSvg,
     principles: principlesSvg,
