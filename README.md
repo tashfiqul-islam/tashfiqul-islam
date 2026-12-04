@@ -127,13 +127,34 @@ and the small utilities that make a developer's day smoother.
 
 <br>
 
+<a href="https://github.com/tashfiqul-islam/ghostframe#gh-dark-mode-only">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/ghostframe-mobile-dark.svg">
+    <img width="100%" src="./assets/ghostframe-dark.svg" alt="ghostframe: the cockpit for Claude Code. A Claude Code plugin that shows what Claude is doing while it does it: a live timeline of every step of the turn, the files changed, the sources read and the to-do list in a docked pane, and a two-row status line with your context and your 5-hour and weekly limits. Runs on Windows, macOS and Linux.">
+  </picture>
+</a>
+<a href="https://github.com/tashfiqul-islam/ghostframe#gh-light-mode-only">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/ghostframe-mobile-light.svg">
+    <img width="100%" src="./assets/ghostframe-light.svg" alt="ghostframe: the cockpit for Claude Code. A Claude Code plugin that shows what Claude is doing while it does it: a live timeline of every step of the turn, the files changed, the sources read and the to-do list in a docked pane, and a two-row status line with your context and your 5-hour and weekly limits. Runs on Windows, macOS and Linux.">
+  </picture>
+</a>
+
+<p align="center">
+  <strong><a href="https://github.com/tashfiqul-islam/ghostframe">Explore ghostframe →</a></strong>
+  &nbsp;·&nbsp; <a href="https://use-ghostframe.dev">Website</a>
+  &nbsp;·&nbsp; <a href="https://github.com/tashfiqul-islam/ghostframe/blob/main/docs/guide/install.md">Install guide</a>
+  &nbsp;·&nbsp; <a href="https://use-ghostframe.dev/releases/">Release notes</a>
+</p>
+
+<br>
+
 ## `05 / SELECTED BUILDS`
 
 | Project                                                                                       | What it does                                                                                                            | Built with             |
 | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------- |
 | [Profile View Counter](https://github.com/tashfiqul-islam/profile-view-counter)               | The visitor badge on this page: themed SVG badges, counted at the edge                                                  | Cloudflare Workers, D1 |
 | [Profile Weather View](https://github.com/tashfiqul-islam/profile-weather-view)               | Writes live Dhaka weather into this README, no API key needed                                                           | Bun, GitHub Actions    |
-| [Ghostframe](https://github.com/tashfiqul-islam/ghostframe)                                   | A grid look for the Claude Code transcript: gutter labels, rails and framed cards                                       | Claude Code            |
 | [Dhaka Metro Station Finder](https://github.com/tashfiqul-islam/metro-station-finder)         | Finds the nearest metro station to any place in Dhaka ([live](https://tashfiqul-islam.github.io/metro-station-finder/)) | Next.js, maps          |
 | [Bengali Text Summarizer](https://github.com/tashfiqul-islam/bengali-text-summarizer-website) | Summarizes Bengali news articles ([live](https://bengali-text-summarizer-website.vercel.app))                           | Next.js, NLP           |
 

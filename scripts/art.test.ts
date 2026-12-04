@@ -5,7 +5,7 @@ import { ICONS } from "./icons";
 describe("art", () => {
   test("every committed image matches the generator", async () => {
     const files = Object.entries(art());
-    expect(files).toHaveLength(20);
+    expect(files).toHaveLength(24);
     const committed = await Promise.all(files.map(([path]) => Bun.file(path).text()));
     expect(committed).toEqual(files.map(([, svg]) => svg));
   });
@@ -24,7 +24,7 @@ describe("art", () => {
     // <picture> media with prefers-color-scheme would follow the OS instead.
     expect(readme).not.toContain("prefers-color-scheme");
     const blocks = [...readme.matchAll(/<a href="([^"]*)">\s*<picture>([\s\S]*?)<\/picture>/g)];
-    expect(blocks).toHaveLength(10);
+    expect(blocks).toHaveLength(12);
     for (const [, link = "", body = ""] of blocks) {
       const mode = /#gh-(dark|light)-mode-only$/.exec(link)?.[1];
       expect(mode).toBeDefined();
