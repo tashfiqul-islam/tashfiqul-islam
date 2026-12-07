@@ -175,16 +175,16 @@ Current conditions, written into this README by [Profile Weather View](https://g
   </tr>
   <tr>
     <!-- Hourly Weather Update -->
-        <td align="center">Clear Sky <img width="15" src="https://raw.githubusercontent.com/basmilius/weather-icons/dev/production/fill/svg/clear-night.svg" alt="Clear Sky icon"></td>
-        <td align="center">20°C</td>
-        <td align="center">06:27</td>
+        <td align="center">Clear Sky <img width="15" src="https://raw.githubusercontent.com/basmilius/weather-icons/dev/production/fill/svg/clear-day.svg" alt="Clear Sky icon"></td>
+        <td align="center">21°C</td>
+        <td align="center">06:28</td>
         <td align="center">17:11</td>
-        <td align="center">71%</td>
+        <td align="center">77%</td>
     <!-- End of Hourly Weather Update -->
   </tr>
 </table>
 
-<p align="center"><sub><em>Last refresh: Sunday, December 06, 2026 at 20:35:49 (UTC+6)</em></sub></p>
+<p align="center"><sub><em>Last refresh: Monday, December 07, 2026 at 08:42:45 (UTC+6)</em></sub></p>
 <!-- End of Dhaka's weather table -->
 
 <br>
