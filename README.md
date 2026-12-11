@@ -179,12 +179,12 @@ Current conditions, written into this README by [Profile Weather View](https://g
         <td align="center">24°C</td>
         <td align="center">06:30</td>
         <td align="center">17:12</td>
-        <td align="center">52%</td>
+        <td align="center">54%</td>
     <!-- End of Hourly Weather Update -->
   </tr>
 </table>
 
-<p align="center"><sub><em>Last refresh: Thursday, December 10, 2026 at 15:49:59 (UTC+6)</em></sub></p>
+<p align="center"><sub><em>Last refresh: Friday, December 11, 2026 at 12:42:11 (UTC+6)</em></sub></p>
 <!-- End of Dhaka's weather table -->
 
 <br>
